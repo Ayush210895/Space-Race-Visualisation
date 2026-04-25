@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="420" viewBox="0 0 920 420">
+<style>
+  .title { font: 700 24px Arial, sans-serif; fill: #172033; }
+  .label { font: 600 13px Arial, sans-serif; fill: #172033; }
+  .value { font: 600 13px Arial, sans-serif; fill: #6b7280; }
+  .tick { font: 600 12px Arial, sans-serif; fill: #6b7280; }
+</style>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="460" y="38" class="title" text-anchor="middle">Global orbital launch attempts by year</text>
+<line x1="70" y1="72.00" x2="890" y2="72.00" stroke="#e5e7eb"/>
+<line x1="70" y1="144.50" x2="890" y2="144.50" stroke="#e5e7eb"/>
+<line x1="70" y1="217.00" x2="890" y2="217.00" stroke="#e5e7eb"/>
+<line x1="70" y1="289.50" x2="890" y2="289.50" stroke="#e5e7eb"/>
+<line x1="70" y1="362.00" x2="890" y2="362.00" stroke="#e5e7eb"/>
+<path d="M70.00,362.00 L83.02,299.50 L96.03,319.50 L109.05,272.00 L122.06,239.50 L135.08,164.50 L148.10,267.00 L161.11,219.50 L174.13,152.00 L187.14,117.00 L200.16,104.50 L213.17,112.00 L226.19,112.00 L239.21,102.00 L252.22,72.00 L265.24,122.00 L278.25,112.00 L291.27,124.50 L304.29,87.00 L317.30,87.00 L330.32,84.50 L343.33,127.00 L356.35,247.00 L369.37,232.00 L382.38,192.00 L395.40,202.00 L408.41,204.50 L421.43,197.00 L434.44,184.50 L447.46,214.50 L460.48,229.50 L473.49,222.00 L486.51,239.50 L499.52,169.50 L512.54,222.00 L525.56,214.50 L538.57,217.00 L551.59,209.50 L564.60,217.00 L577.62,219.50 L590.63,194.50 L603.65,199.50 L616.67,227.00 L629.68,227.00 L642.70,262.00 L655.71,247.00 L668.73,239.50 L681.75,269.50 L694.76,277.00 L707.78,247.00 L720.79,244.50 L733.81,249.50 L746.83,244.50 L759.84,277.00 L772.86,264.50 L785.87,274.50 L798.89,254.50 L811.90,237.00 L824.92,239.50 L837.94,144.50 L850.95,139.50 L863.97,77.00 L876.98,97.00 L890.00,212.00" fill="none" stroke="#4d8eff" stroke-width="3"/>
+<circle cx="70.00" cy="362.00" r="3.5" fill="#00bcd4"/>
+<circle cx="83.02" cy="299.50" r="3.5" fill="#00bcd4"/>
+<circle cx="96.03" cy="319.50" r="3.5" fill="#00bcd4"/>
+<circle cx="109.05" cy="272.00" r="3.5" fill="#00bcd4"/>
+<circle cx="122.06" cy="239.50" r="3.5" fill="#00bcd4"/>
+<circle cx="135.08" cy="164.50" r="3.5" fill="#00bcd4"/>
+<circle cx="148.10" cy="267.00" r="3.5" fill="#00bcd4"/>
+<circle cx="161.11" cy="219.50" r="3.5" fill="#00bcd4"/>
+<circle cx="174.13" cy="152.00" r="3.5" fill="#00bcd4"/>
+<circle cx="187.14" cy="117.00" r="3.5" fill="#00bcd4"/>
+<circle cx="200.16" cy="104.50" r="3.5" fill="#00bcd4"/>
+<circle cx="213.17" cy="112.00" r="3.5" fill="#00bcd4"/>
+<circle cx="226.19" cy="112.00" r="3.5" fill="#00bcd4"/>
+<circle cx="239.21" cy="102.00" r="3.5" fill="#00bcd4"/>
+<circle cx="252.22" cy="72.00" r="3.5" fill="#00bcd4"/>
+<circle cx="265.24" cy="122.00" r="3.5" fill="#00bcd4"/>
+<circle cx="278.25" cy="112.00" r="3.5" fill="#00bcd4"/>
+<circle cx="291.27" cy="124.50" r="3.5" fill="#00bcd4"/>
+<circle cx="304.29" cy="87.00" r="3.5" fill="#00bcd4"/>
+<circle cx="317.30" cy="87.00" r="3.5" fill="#00bcd4"/>
+<circle cx="330.32" cy="84.50" r="3.5" fill="#00bcd4"/>
+<circle cx="343.33" cy="127.00" r="3.5" fill="#00bcd4"/>
+<circle cx="356.35" cy="247.00" r="3.5" fill="#00bcd4"/>
+<circle cx="369.37" cy="232.00" r="3.5" fill="#00bcd4"/>
+<circle cx="382.38" cy="192.00" r="3.5" fill="#00bcd4"/>
+<circle cx="395.40" cy="202.00" r="3.5" fill="#00bcd4"/>
+<circle cx="408.41" cy="204.50" r="3.5" fill="#00bcd4"/>
+<circle cx="421.43" cy="197.00" r="3.5" fill="#00bcd4"/>
+<circle cx="434.44" cy="184.50" r="3.5" fill="#00bcd4"/>
+<circle cx="447.46" cy="214.50" r="3.5" fill="#00bcd4"/>
+<circle cx="460.48" cy="229.50" r="3.5" fill="#00bcd4"/>
+<circle cx="473.49" cy="222.00" r="3.5" fill="#00bcd4"/>
+<circle cx="486.51" cy="239.50" r="3.5" fill="#00bcd4"/>
+<circle cx="499.52" cy="169.50" r="3.5" fill="#00bcd4"/>
+<circle cx="512.54" cy="222.00" r="3.5" fill="#00bcd4"/>
+<circle cx="525.56" cy="214.50" r="3.5" fill="#00bcd4"/>
+<circle cx="538.57" cy="217.00" r="3.5" fill="#00bcd4"/>
+<circle cx="551.59" cy="209.50" r="3.5" fill="#00bcd4"/>
+<circle cx="564.60" cy="217.00" r="3.5" fill="#00bcd4"/>
+<circle cx="577.62" cy="219.50" r="3.5" fill="#00bcd4"/>
+<circle cx="590.63" cy="194.50" r="3.5" fill="#00bcd4"/>
+<circle cx="603.65" cy="199.50" r="3.5" fill="#00bcd4"/>
+<circle cx="616.67" cy="227.00" r="3.5" fill="#00bcd4"/>
+<circle cx="629.68" cy="227.00" r="3.5" fill="#00bcd4"/>
+<circle cx="642.70" cy="262.00" r="3.5" fill="#00bcd4"/>
+<circle cx="655.71" cy="247.00" r="3.5" fill="#00bcd4"/>
+<circle cx="668.73" cy="239.50" r="3.5" fill="#00bcd4"/>
+<circle cx="681.75" cy="269.50" r="3.5" fill="#00bcd4"/>
+<circle cx="694.76" cy="277.00" r="3.5" fill="#00bcd4"/>
+<circle cx="707.78" cy="247.00" r="3.5" fill="#00bcd4"/>
+<circle cx="720.79" cy="244.50" r="3.5" fill="#00bcd4"/>
+<circle cx="733.81" cy="249.50" r="3.5" fill="#00bcd4"/>
+<circle cx="746.83" cy="244.50" r="3.5" fill="#00bcd4"/>
+<circle cx="759.84" cy="277.00" r="3.5" fill="#00bcd4"/>
+<circle cx="772.86" cy="264.50" r="3.5" fill="#00bcd4"/>
+<circle cx="785.87" cy="274.50" r="3.5" fill="#00bcd4"/>
+<circle cx="798.89" cy="254.50" r="3.5" fill="#00bcd4"/>
+<circle cx="811.90" cy="237.00" r="3.5" fill="#00bcd4"/>
+<circle cx="824.92" cy="239.50" r="3.5" fill="#00bcd4"/>
+<circle cx="837.94" cy="144.50" r="3.5" fill="#00bcd4"/>
+<circle cx="850.95" cy="139.50" r="3.5" fill="#00bcd4"/>
+<circle cx="863.97" cy="77.00" r="3.5" fill="#00bcd4"/>
+<circle cx="876.98" cy="97.00" r="3.5" fill="#00bcd4"/>
+<circle cx="890.00" cy="212.00" r="3.5" fill="#00bcd4"/>
+<text x="70.00" y="396" class="tick" text-anchor="middle">1957</text>
+<text x="486.51" y="396" class="tick" text-anchor="middle">1989</text>
+<text x="890.00" y="396" class="tick" text-anchor="middle">2020</text>
+</svg>
